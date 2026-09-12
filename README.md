@@ -11,7 +11,7 @@
 
 👉 **[Launch Live Website](https://IBahaaaldin.github.io/hero-classical-crimson/)**
 
-![Hero 3: Classical Crimson Luxury Preview](preview.png)
+![Hero 3: Classical Crimson Luxury Preview](https://ibahaaaldin.github.io/hero-classical-crimson/preview.png)
 
 ---
 
