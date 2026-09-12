@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bahaa Mohammed | Classical Crimson Hero — Full-Stack Product Engineer Dubai</title>
+  <meta name="description" content="Classical Crimson Hero for Bahaa Mohammed. UAE-based full-stack product engineer building CarzUAE, Designers Puzzle, and 26+ production client platforms.">
+  
+  <link rel="icon" href="assets/bahaa_logo_transparent.png" type="image/png">
+  
+  <!-- Typography matching editorial classical aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Cinzel:wght@500;700;800;900&family=Outfit:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="hero3.css">
+</head>
+<body class="lang-en theme-crimson">
+
+  <!-- Main Viewport Canvas (Strict zero scrolling, 100vh) -->
+  <main class="viewport-wrapper" id="viewportWrapper">
+    <div class="crimson-card" id="crimsonCard">
+
+      <!-- Ambient Architectural Shadows & Dynamic Vignette -->
+      <div class="card-ambient-backdrop" aria-hidden="true">
+        <!-- Giant Primary Crimson Circle Graphic on the right -->
+        <div class="crimson-primary-circle" id="primaryCircle">
+          <div class="circle-inner-glow"></div>
+        </div>
+        <!-- Secondary Crimson Accent Orb on bottom left -->
+        <div class="crimson-secondary-orb" id="secondaryOrb"></div>
+        <!-- Subtle radial noir vignette -->
+        <div class="noir-radial-vignette"></div>
+      </div>
+
+      <!-- Foreground Sculpture Stage Layer -->
+      <div class="sculpture-stage" id="sculptureStage" aria-hidden="true">
+        <div class="sculpture-wrapper" id="sculptureWrapper">
+          <div class="sculpture-backglow"></div>
+          <img src="assets/bahaa_crimson_masterpiece.png" 
+               alt="Bahaa Mohammed Classical Crimson Marble Sculpture" 
+               class="sculpture-img" 
+               id="sculptureImg"
+               draggable="false">
+          <div class="sculpture-ground-shadow"></div>
+        </div>
+      </div>
+
+      <!-- Foreground Framed Content Grid -->
+      <div class="crimson-content-grid" id="contentGrid">
+
+        <!-- Top Navigation Bar -->
+        <header class="crimson-header">
+          <!-- Top Left: Minimal Red Striped Signature Brand Mark -->
+          <div class="brand-block">
+            <a href="#" class="brand-link" id="brandLogo" aria-label="Bahaa Mohammed Portfolio Home">
+              <!-- Bahaa Mohammed Signature 3D Logo -->
+              <div class="logo-box">
+                <img src="assets/bahaa_logo_transparent.png" alt="B" class="logo-img">
+              </div>
+              <div class="brand-labels">
+                <span class="brand-name">BAHAA MOHAMMED</span>
+                <span class="brand-role" data-en="FULL-STACK PRODUCT ENGINEER" data-ar="مهندس منتجات برمجية">FULL-STACK PRODUCT ENGINEER</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Top Right: Minimal Clean Nav Links + Controls -->
+          <div class="nav-cluster">
+            <nav class="crimson-nav" aria-label="Primary Navigation">
+              <a href="#about" class="nav-item" data-modal="about" data-en="ABOUT" data-ar="عني">ABOUT</a>
+              <a href="#platforms" class="nav-item" data-modal="platforms" data-en="PLATFORMS" data-ar="المنصات">PLATFORMS</a>
+              <a href="#works" class="nav-item" data-modal="client-work" data-en="WORKS" data-ar="الأعمال">WORKS</a>
+              <a href="#statements" class="nav-item" data-modal="ai" data-en="STATEMENTS" data-ar="البيانات">STATEMENTS</a>
+              <a href="#contact" class="nav-item" data-modal="contact" data-en="CONTACTS" data-ar="اتصل">CONTACTS</a>
+            </nav>
+
+            <!-- Language Switcher Pill -->
+            <button class="lang-toggle-btn" id="btnLangToggle" title="Toggle English / Arabic" aria-label="Toggle language">
+              <span class="lang-tag" id="langTag">AR</span>
+              <span class="lang-name" id="langName">العربية</span>
+            </button>
+
+            <!-- Hamburger Button for Full Drawer -->
+            <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open portfolio menu" aria-expanded="false" title="Menu Index">
+              <span class="line line-1"></span>
+              <span class="line line-2"></span>
+              <span class="line line-3"></span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Main Editorial Hero Body -->
+        <div class="hero-editorial-body">
+          
+          <!-- Left Column: Editorial Typography & Interactive Controls -->
+          <div class="editorial-col-left">
+
+            <!-- Eyebrow Tagline -->
+            <div class="crimson-eyebrow" id="heroEyebrow">
+              <span class="eyebrow-accent-bullet"></span>
+              <span class="eyebrow-text" id="eyebrowText" data-en="OUR VERSION / DUBAI, UAE" data-ar="نسختنا الخاصة / دبي، الإمارات">OUR VERSION / DUBAI, UAE</span>
+            </div>
+
+            <!-- Main Massive Bold Headline -->
+            <div class="hero-headline-wrap">
+              <h1 class="crimson-title" id="crimsonHeadline">
+                <span class="title-main" id="titleMainWord" data-en="ENGINEERING" data-ar="هندسة برمجية">ENGINEERING</span>
+              </h1>
+              <div class="title-sub-descriptor" id="titleDescriptor" data-en="HIGH VELOCITY · MARKETPLACES · AI SYSTEMS" data-ar="سرعة عالية · أسواق إلكترونية · أنظمة ذكاء">
+                HIGH VELOCITY &middot; MARKETPLACES &middot; AI SYSTEMS
+              </div>
+            </div>
+
+            <!-- Curated Narrative Bio Paragraph -->
+            <p class="crimson-narrative" id="crimsonNarrative" 
+               data-en="Bahaa Mohammed is an architectural product engineer based in Dubai. Combining deep full-stack architecture with production AI engineering, he designs and ships scalable marketplace ecosystems like CarzUAE (12.4k users), Designers Puzzle (1.8M AED/mo), and 26+ resilient client platforms across the Emirates."
+               data-ar="بهاء محمد مهندس منتجات برمجية في دبي. يجمع بين البنية التحتية البرمجية المتكاملة وهندسة الذكاء الاصطناعي، لتصميم وإطلاق منصات ضخمة مثل CarzUAE (أكثر من 12.4 ألف مستخدم)، وديزاينرز بازل (1.8 مليون درهم شهرياً)، وأكثر من 26 منصة عملاء عبر الإمارات.">
+              Bahaa Mohammed is an architectural product engineer based in Dubai. Combining deep full-stack architecture with production AI engineering, he designs and ships scalable marketplace ecosystems like CarzUAE (12.4k users), Designers Puzzle (1.8M AED/mo), and 26+ resilient client platforms across the Emirates.
+            </p>
+
+            <!-- Metrics Pill Row -->
+            <div class="crimson-metrics-row">
+              <button class="c-metric-card" data-modal="platforms" title="CarzUAE, Designers Puzzle & Auto Platform">
+                <div class="c-metric-val">3</div>
+                <div class="c-metric-lbl" data-en="Live Marketplaces" data-ar="منصات حية">Live Marketplaces</div>
+              </button>
+              <div class="c-metric-divider"></div>
+              <button class="c-metric-card" data-modal="client-work" title="Web & Cloud Platforms">
+                <div class="c-metric-val">26+</div>
+                <div class="c-metric-lbl" data-en="Client Platforms" data-ar="مواقع عملاء">Client Platforms</div>
+              </button>
+              <div class="c-metric-divider"></div>
+              <button class="c-metric-card" data-modal="platforms" title="Escrow Payment Volume">
+                <div class="c-metric-val"><span class="currency">AED</span> 1.8M<span class="sub">/mo</span></div>
+                <div class="c-metric-lbl" data-en="Escrow Volume" data-ar="حجم المعاملات">Escrow Volume</div>
+              </button>
+            </div>
+
+            <!-- Call to Action Cluster with Signature Circular Arrow Button -->
+            <div class="cta-cluster">
+              <div class="cta-text-group">
+                <button class="cta-text-link" data-modal="platforms" id="ctaPrimaryText" data-en="Explore Production Systems" data-ar="استكشف الأنظمة البرمجية">
+                  Explore Production Systems
+                </button>
+                <span class="cta-sub-note" data-en="CarzUAE &middot; Designers Puzzle &middot; Cloud Escrow" data-ar="كارز الإمارات · ديزاينرز بازل · الدفع الآمن">
+                  CarzUAE &middot; Designers Puzzle &middot; Cloud Escrow
+                </span>
+              </div>
+              <!-- Circular Arrow Button switched to the right -->
+              <button class="crimson-circle-btn" id="btnExploreWorks" data-modal="platforms" aria-label="Explore Bahaa's production works" title="Explore platforms">
+                <svg class="arrow-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+
+          </div>
+
+          <!-- Right Space: Sculpture & Circle Visual Focal Area (Visual alignment) -->
+          <div class="editorial-col-right" aria-hidden="true">
+            <!-- Floating interactive feature chip -->
+            <button class="floating-badge-chip" data-modal="about" title="View Bahaa's Classical Dossier">
+              <span class="chip-status-pulse"></span>
+              <span class="chip-title" data-en="BAHAA MOHAMMED &middot; DUBAI" data-ar="بهاء محمد · دبي">BAHAA MOHAMMED &middot; DUBAI</span>
+              <span class="chip-sub" data-en="CLASSICAL CRIMSON EDITION" data-ar="إصدار القرمزي الكلاسيكي">CLASSICAL CRIMSON EDITION</span>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Bottom Status Bar & Pagination Slider Track -->
+        <footer class="crimson-footer">
+          <!-- Left: Editorial Pagination Indicator matching reference (01 ————— 03) -->
+          <div class="pagination-track-wrap" id="paginationTrack">
+            <button class="page-step-num active" id="btnStep1" data-step="0" title="Slide 01: Engineering">01</button>
+            <div class="progress-bar-rail" id="progressRail">
+              <div class="progress-bar-fill" id="progressFill"></div>
+            </div>
+            <button class="page-step-num" id="btnStep2" data-step="1" title="Slide 02: Platforms">02</button>
+            <div class="progress-bar-rail rail-2">
+              <div class="progress-bar-fill fill-2"></div>
+            </div>
+            <button class="page-step-num" id="btnStep3" data-step="2" title="Slide 03: Architecture">03</button>
+          </div>
+
+          <!-- Center: Sound & Ambient Audio Synthesizer Toggle -->
+          <div class="footer-center-audio">
+            <button class="crimson-audio-btn" id="btnAudioToggle" aria-label="Toggle ambient atmospheric synth">
+              <svg class="audio-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+              </svg>
+              <span class="audio-lbl" id="audioLbl" data-en="Ambient Audio: Off" data-ar="الصوت التفاعلي: مغلق">Ambient Audio: Off</span>
+            </button>
+          </div>
+
+          <!-- Right: Contact & Status pill -->
+          <div class="footer-right-actions">
+            <button class="status-hire-btn" data-modal="contact" id="btnFooterContact">
+              <span class="green-indicator"></span>
+              <span class="hire-text" data-en="Available for Q3/Q4 Projects" data-ar="متاح لمشاريع الربع الثالث والرابع">Available for Q3/Q4 Projects</span>
+              <span class="hire-arrow">&rarr;</span>
+            </button>
+          </div>
+        </footer>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Side Navigation Drawer Modal -->
+  <aside class="side-drawer" id="sideDrawer" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-brand">
+          <div class="crimson-mark-bars" aria-hidden="true">
+            <span class="mark-bar bar-1"></span>
+            <span class="mark-bar bar-2"></span>
+            <span class="mark-bar bar-3"></span>
+          </div>
+          <span class="drawer-title">BAHAA MOHAMMED</span>
+        </div>
+        <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close menu">&times;</button>
+      </div>
+      
+      <div class="drawer-body">
+        <nav class="drawer-nav">
+          <a href="#about" class="drawer-link" data-modal="about">
+            <span class="drawer-num">01</span>
+            <span class="drawer-text" data-en="About Bahaa" data-ar="عن بهاء">About Bahaa</span>
+          </a>
+          <a href="#platforms" class="drawer-link" data-modal="platforms">
+            <span class="drawer-num">02</span>
+            <span class="drawer-text" data-en="Major Platforms (CarzUAE & Escrow)" data-ar="المنصات الكبرى (كارز وبازل)">Major Platforms</span>
+          </a>
+          <a href="#works" class="drawer-link" data-modal="client-work">
+            <span class="drawer-num">03</span>
+            <span class="drawer-text" data-en="26+ Client Web Solutions" data-ar="أكثر من 26 مشروع للعملاء">26+ Client Web Solutions</span>
+          </a>
+          <a href="#statements" class="drawer-link" data-modal="ai">
+            <span class="drawer-num">04</span>
+            <span class="drawer-text" data-en="AI Augmentation & Speed" data-ar="قوة الذكاء الاصطناعي">AI Augmentation</span>
+          </a>
+          <a href="#contact" class="drawer-link" data-modal="contact">
+            <span class="drawer-num">05</span>
+            <span class="drawer-text" data-en="Get in Touch / Dubai" data-ar="تواصل معي / دبي">Get in Touch</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="drawer-footer">
+        <div class="drawer-location">Dubai &middot; Abu Dhabi &middot; Sharjah, UAE</div>
+        <div class="drawer-copy">&copy; 2026 Bahaa Mohammed. All rights reserved.</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Comprehensive Portfolio Modals (Themed in Crimson Obsidian) -->
+  
+  <!-- 1. Platforms Modal -->
+  <dialog class="portfolio-modal" id="modal-platforms">
+    <div class="modal-card">
+      <header class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-tag">MAJOR PRODUCTION PLATFORMS</span>
+          <h2 class="modal-heading" data-en="High-Scale Marketplaces & Escrow Systems" data-ar="الأسواق الرقمية وأنظمة الدفع الآمن">High-Scale Marketplaces & Escrow Systems</h2>
+        </div>
+        <button class="modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+      </header>
+      <div class="modal-body">
+        <div class="platform-grid">
+          <!-- CarzUAE -->
+          <div class="platform-card">
+            <div class="platform-badge-row">
+              <span class="p-badge active">LIVE IN PRODUCTION</span>
+              <span class="p-category">AUTOMOTIVE MARKETPLACE</span>
+            </div>
+            <h3 class="platform-title">CarzUAE</h3>
+            <p class="platform-desc" data-en="Full-stack automotive trading marketplace connecting buyers and certified dealerships across UAE. Features multi-criteria search, bilingual filtering, real-time lead routing, and WhatsApp dealer APIs." data-ar="منصة تجارة سيارات متكاملة تربط المشترين بالوكالات المعتمدة في الإمارات. تتضمن محرك بحث ذكي، وفلاتر ثنائية اللغة، وتوجيه فوري للعملاء المحتملين عبر واتساب.">
+              Full-stack automotive trading marketplace connecting buyers and certified dealerships across UAE. Features multi-criteria search, bilingual filtering, real-time lead routing, and WhatsApp dealer APIs.
+            </p>
+            <div class="platform-metrics">
+              <div class="pm-box">
+                <span class="pm-val">12,400+</span>
+                <span class="pm-lbl">Active Users</span>
+              </div>
+              <div class="pm-box">
+                <span class="pm-val">2,100+</span>
+                <span class="pm-lbl">Verified Listings</span>
+              </div>
+              <div class="pm-box">
+                <span class="pm-val">&lt; 120ms</span>
+                <span class="pm-lbl">Search Latency</span>
+              </div>
+            </div>
+            <div class="tech-tags">
+              <span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Tailwind</span><span>Redis</span>
+            </div>
+          </div>
+
+          <!-- Designers Puzzle -->
+          <div class="platform-card">
+            <div class="platform-badge-row">
+              <span class="p-badge active">HIGH-VALUE ESCROW</span>
+              <span class="p-category">FURNITURE & FITOUT COMMERCE</span>
+            </div>
+            <h3 class="platform-title">Designers Puzzle</h3>
+            <p class="platform-desc" data-en="Custom bespoke furniture and interior fitout commerce platform serving high-net-worth clients in Dubai and Abu Dhabi. Built multi-vendor order orchestration, milestone escrow payments, and dynamic 3D quote configurators." data-ar="منصة تجارة إلكترونية للأثاث الفاخر والتصميم الداخلي لعملاء النخبة في دبي وأبوظبي. تشمل نظام دفع آمن ومحرك تسعير مخصص.">
+              Custom bespoke furniture and interior fitout commerce platform serving high-net-worth clients in Dubai and Abu Dhabi. Built multi-vendor order orchestration, milestone escrow payments, and dynamic 3D quote configurators.
+            </p>
+            <div class="platform-metrics">
+              <div class="pm-box">
+                <span class="pm-val">AED 1.8M</span>
+                <span class="pm-lbl">Monthly Volume</span>
+              </div>
+              <div class="pm-box">
+                <span class="pm-val">99.98%</span>
+                <span class="pm-lbl">Uptime</span>
+              </div>
+              <div class="pm-box">
+                <span class="pm-val">Escrow</span>
+                <span class="pm-lbl">Milestone Security</span>
+              </div>
+            </div>
+            <div class="tech-tags">
+              <span>React</span><span>Node.js</span><span>Stripe Escrow</span><span>AWS S3</span><span>Docker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 2. Client Work Modal -->
+  <dialog class="portfolio-modal" id="modal-client-work">
+    <div class="modal-card">
+      <header class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-tag">PRODUCTION REPERTOIRE</span>
+          <h2 class="modal-heading" data-en="26+ Delivered Client Websites & Systems" data-ar="أكثر من 26 مشروعاً ومنصة منجزة">26+ Delivered Client Websites & Systems</h2>
+        </div>
+        <button class="modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+      </header>
+      <div class="modal-body">
+        <p class="modal-intro" data-en="Across Dubai, Sharjah, and the GCC, Bahaa has engineered high-converting web applications, luxury brand platforms, real estate showcases, and automated portals." data-ar="عبر دبي والشارقة والخليج، صمم بهاء وطور مواقع وتطبيقات ويب عالية التحويل لقطاعات العقارات والضيافة والخدمات التجارية.">
+          Across Dubai, Sharjah, and the GCC, Bahaa has engineered high-converting web applications, luxury brand platforms, real estate showcases, and automated portals.
+        </p>
+        <div class="works-cards-grid">
+          <div class="work-mini-card">
+            <h4>Prime Real Estate Portal</h4>
+            <p>Interactive property map search, virtual tours, and WhatsApp CRM integration for Dubai Marina brokerage.</p>
+            <span class="work-tech">Vue.js &middot; Mapbox &middot; Firebase</span>
+          </div>
+          <div class="work-mini-card">
+            <h4>Luxury Hospitality Concierge</h4>
+            <p>VIP booking engine with multi-currency checkout, dynamic calendar, and automated invoice generation.</p>
+            <span class="work-tech">Next.js &middot; Stripe &middot; Tailwind</span>
+          </div>
+          <div class="work-mini-card">
+            <h4>Corporate Fleet Management</h4>
+            <p>Telemetry dashboard with GPS tracking, scheduled maintenance alerts, and driver scheduling modules.</p>
+            <span class="work-tech">React &middot; Node.js &middot; WebSockets</span>
+          </div>
+          <div class="work-mini-card">
+            <h4>Boutique Retail Brand</h4>
+            <p>Headless Shopify storefront with sub-second page loads and seamless Apple Pay one-click checkout.</p>
+            <span class="work-tech">Shopify Liquid &middot; TypeScript &middot; CDN</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 3. AI Superpower Modal -->
+  <dialog class="portfolio-modal" id="modal-ai">
+    <div class="modal-card">
+      <header class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-tag">ENGINEERING VELOCITY</span>
+          <h2 class="modal-heading" data-en="AI-Augmented Full-Stack Development" data-ar="التطوير الفائق المدعوم بالذكاء الاصطناعي">AI-Augmented Full-Stack Development</h2>
+        </div>
+        <button class="modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+      </header>
+      <div class="modal-body">
+        <div class="ai-superpower-container">
+          <div class="ai-stat-banner">
+            <span class="ai-multiplier">5x - 10x</span>
+            <span class="ai-stat-lbl" data-en="Development & Delivery Velocity" data-ar="مضاعفة سرعة التطوير والتسليم">Development & Delivery Velocity</span>
+          </div>
+          <p class="ai-desc" data-en="By leveraging cutting-edge LLM pipelines, autonomous coding workflows, and automated test orchestration, Bahaa delivers enterprise-grade products in days rather than months, maintaining strict TypeScript rigor and flawless visual finish." data-ar="من خلال توظيف مسارات الذكاء الاصطناعي المتقدمة وبيئات العمل الآلية، يسلم بهاء منتجات متكاملة بمستوى الشركات الكبرى خلال أيام بدلاً من أشهر، مع التزام تام بجودة الكود وتصاميم استثنائية.">
+            By leveraging cutting-edge LLM pipelines, autonomous coding workflows, and automated test orchestration, Bahaa delivers enterprise-grade products in days rather than months, maintaining strict TypeScript rigor and flawless visual finish.
+          </p>
+          <div class="ai-features-list">
+            <div class="ai-feature-pill">✦ Autonomous Agentic Prototyping</div>
+            <div class="ai-feature-pill">✦ Automated Test-Driven Generation</div>
+            <div class="ai-feature-pill">✦ Multi-Model Fine Tuning & RAG</div>
+            <div class="ai-feature-pill">✦ Zero-Drift Full-Stack Architecture</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 4. About Modal -->
+  <dialog class="portfolio-modal" id="modal-about">
+    <div class="modal-card">
+      <header class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-tag">ARCHITECTURAL DOSSIER</span>
+          <h2 class="modal-heading" data-en="About Bahaa Mohammed" data-ar="عن بهاء محمد">About Bahaa Mohammed</h2>
+        </div>
+        <button class="modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+      </header>
+      <div class="modal-body">
+        <div class="about-dossier-grid">
+          <div class="about-portrait-pane">
+            <img src="assets/bahaa_photo.png" alt="Bahaa Mohammed" class="dossier-photo">
+            <div class="dossier-caption">
+              <strong>Bahaa Mohammed</strong>
+              <span>Full-Stack & Product Engineer &middot; Dubai</span>
+            </div>
+          </div>
+          <div class="about-text-pane">
+            <h3 data-en="Crafting Scalable Digital Realities in Dubai" data-ar="بناء حلول رقمية قابلة للتوسع في دبي">Crafting Scalable Digital Realities in Dubai</h3>
+            <p data-en="With over 7 years of deep engineering experience, Bahaa combines visual perfection with robust systems engineering. He bridges frontend aesthetics, reactive microservices, cloud infrastructure, and AI automation to deliver high-impact software." data-ar="بخبرة تفوق 7 سنوات، يجمع بهاء بين الإتقان البصري والهندسة البرمجية المتينة، ليربط بين واجهات المستخدم الجذابة، والأنظمة السحابية الموزعة، وأتمتة الذكاء الاصطناعي.">
+              With over 7 years of deep engineering experience, Bahaa combines visual perfection with robust systems engineering. He bridges frontend aesthetics, reactive microservices, cloud infrastructure, and AI automation to deliver high-impact software.
+            </p>
+            <div class="skills-cluster">
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">Next.js / React</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Python & AI</span>
+              <span class="skill-tag">PostgreSQL / Redis</span>
+              <span class="skill-tag">Cloud & Docker</span>
+              <span class="skill-tag">Bilingual UX (AR/EN)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 5. Contact Modal -->
+  <dialog class="portfolio-modal" id="modal-contact">
+    <div class="modal-card modal-card-sm">
+      <header class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-tag">START A PROJECT</span>
+          <h2 class="modal-heading" data-en="Connect with Bahaa in Dubai" data-ar="تواصل مع بهاء في دبي">Connect with Bahaa in Dubai</h2>
+        </div>
+        <button class="modal-close" data-close-modal aria-label="Close dialog">&times;</button>
+      </header>
+      <div class="modal-body">
+        <p class="contact-sub" data-en="Available for high-impact platform architecture, AI product development, and full-stack contracts across the UAE & globally." data-ar="متاح للمشاريع الكبرى وتطوير منصات الذكاء الاصطناعي وعقود التطوير المتكامل في الإمارات وعالمياً.">
+          Available for high-impact platform architecture, AI product development, and full-stack contracts across the UAE & globally.
+        </p>
+        <div class="contact-links-list">
+          <a href="mailto:ibahaaaldin@gmail.com" class="contact-item">
+            <span class="c-icon">✉</span>
+            <div class="c-info">
+              <span class="c-label">Direct Email</span>
+              <span class="c-val">ibahaaaldin@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://wa.me/971500000000" target="_blank" rel="noopener" class="contact-item">
+            <span class="c-icon">💬</span>
+            <div class="c-info">
+              <span class="c-label">WhatsApp Direct</span>
+              <span class="c-val">+971 (Dubai / UAE)</span>
+            </div>
+          </a>
+          <a href="https://github.com/ibahaaaldin" target="_blank" rel="noopener" class="contact-item">
+            <span class="c-icon">🐙</span>
+            <div class="c-info">
+              <span class="c-label">GitHub Repository</span>
+              <span class="c-val">github.com/ibahaaaldin</span>
+            </div>
+          </a>
+          <a href="https://ibahaaaldin.github.io" target="_blank" rel="noopener" class="contact-item">
+            <span class="c-icon">🌐</span>
+            <div class="c-info">
+              <span class="c-label">Official Portfolio Website</span>
+              <span class="c-val">ibahaaaldin.github.io</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- External JavaScript -->
+  <script src="hero3.js"></script>
+</body>
+</html>
