@@ -1421,3 +1421,163 @@ body.lang-ar .crimson-circle-btn .arrow-svg {
     grid-template-columns: 1fr;
   }
 }
+
+/* Phones and short screens: the page scrolls, and the sculpture sits above the text */
+@media (max-width: 768px), (max-height: 600px) {
+  html, body {
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+  .viewport-wrapper {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 12px;
+    overflow: visible;
+  }
+  .crimson-card {
+    height: auto;
+    max-height: none;
+    min-height: 0;
+  }
+  .crimson-content-grid {
+    height: auto;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .crimson-content-grid {
+    padding: 14px 20px 20px;
+  }
+  .brand-block .brand-link {
+    gap: 10px;
+  }
+  .brand-name {
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    line-height: 1.2;
+  }
+  .brand-role {
+    display: none;
+  }
+  .nav-cluster {
+    gap: 8px;
+  }
+  .lang-toggle-btn {
+    min-height: 40px;
+  }
+  .hamburger-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* It would cover the footer buttons */
+  .crimson-secondary-orb {
+    display: none;
+  }
+
+  /* Room for the sculpture between the header and the text */
+  .hero-editorial-body {
+    padding-top: 330px;
+  }
+  .sculpture-wrapper {
+    top: 72px;
+    bottom: auto;
+    left: 0;
+    right: 0;
+    width: auto;
+    height: 350px;
+    opacity: 1;
+  }
+  .crimson-primary-circle {
+    top: 250px;
+    left: calc(50% - 140px);
+    right: auto;
+    width: 280px;
+    height: 280px;
+  }
+  .editorial-col-left {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    gap: 18px;
+  }
+  .crimson-eyebrow {
+    letter-spacing: 0.14em;
+  }
+  .crimson-title {
+    font-size: clamp(34px, 11.4vw, 84px);
+  }
+  .title-sub-descriptor {
+    letter-spacing: 0.1em;
+    line-height: 1.5;
+  }
+  .crimson-narrative {
+    font-size: 15px;
+    max-width: none;
+  }
+  .crimson-metrics-row {
+    width: 100%;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px;
+  }
+  .c-metric-card {
+    padding: 2px;
+    text-align: start;
+  }
+  .c-metric-val {
+    font-size: 18px;
+    white-space: nowrap;
+  }
+  .cta-cluster {
+    justify-content: space-between;
+  }
+  .crimson-circle-btn {
+    flex-shrink: 0;
+  }
+  .crimson-footer {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    height: auto;
+  }
+  .pagination-track-wrap {
+    width: 100%;
+    justify-content: center;
+  }
+  .page-step-num {
+    padding: 8px;
+  }
+  .crimson-audio-btn,
+  .status-hire-btn {
+    min-height: 40px;
+    white-space: nowrap;
+  }
+  .modal-card {
+    padding: 20px;
+  }
+  .portfolio-modal {
+    padding: 12px;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+  }
+  .platform-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .lang-name {
+    display: none;
+  }
+}
